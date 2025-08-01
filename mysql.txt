@@ -1,0 +1,14 @@
+use administrador -- o base de datos ya creada o crear una con el nombre administrador
+
+
+CREATE TABLE productos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    descripcion TEXT,
+    precio DECIMAL(10,2) NOT NULL,
+    stock INT NOT NULL
+);
+
+-- Datos de ejemplo
+INSERT INTO productos (nombre, descripcion, precio, stock)
+VALUES ('Laptop', 'Lenovo IdeaPad', 899.99, 15);
